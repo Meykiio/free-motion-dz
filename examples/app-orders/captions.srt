@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:02,921
+Tu réponds encore à chaque commande à la main ?
+
+2
+00:00:03,201 --> 00:00:06,235
+Prix, taille, livraison, toujours les mêmes questions.
+
+3
+00:00:06,835 --> 00:00:08,835
+Regroupe tout dans un seul tableau.
+
+4
+00:00:09,115 --> 00:00:10,805
+Chaque commande a son statut.
+
+5
+00:00:11,405 --> 00:00:13,957
+Et tu vois tes ventes grimper, jour après jour.
+
+6
+00:00:14,557 --> 00:00:16,626
+Ton application, présentée comme ça.

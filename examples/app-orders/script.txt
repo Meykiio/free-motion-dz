@@ -1,0 +1,9 @@
+Tu réponds encore à chaque commande à la main ?
+Prix, taille, livraison, toujours les mêmes questions.
+
+Regroupe tout dans un seul tableau.
+Chaque commande a son statut.
+
+Et tu vois tes ventes grimper, jour après jour.
+
+Ton application, présentée comme ça.

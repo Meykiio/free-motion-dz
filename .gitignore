@@ -1,0 +1,10 @@
+# user videos stay on their own computer
+examples/*/out/
+videos/*
+!videos/.gitkeep
+*.tmp
+.DS_Store
+Thumbs.db
+.env*
+# the original prompt files this repo was built from (kept locally)
+/*.txt

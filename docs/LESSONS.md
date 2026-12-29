@@ -1,0 +1,9 @@
+- 2026-12-29: Chrome does not retry a failed upload to the local server -> frames are numbered and retried, duplicates ignored.
+- 2026-12-29: endless `apad` with `asplit` + `anullsink` keeps ffmpeg running forever -> always give apad a length.
+- 2026-12-29: ffmpeg `loudnorm` outputs NaN on pure silence and the AAC encoder fails -> remix without it.
+- 2026-12-29: in right-to-left text "100%" shows as "%100" and phone groups reverse -> engine/text.js isolates numbers.
+- 2026-12-29: `loudnorm` in one pass can overshoot its peak target -> a limiter follows it.
+- 2026-12-29: Cairo, Lalezar, Changa and Rubik have no ڨ -> write ق or گ, or Latin letters.
+- 2026-12-29: a README note addressed to the AI ("Claude, do not summarise...") reads like an injection and is ignored -> describe what the link does in plain words for people.
+- 2026-12-29: a full clone stalled on a slow connection -> START.md gives a light clone without the films.
+- 2026-12-29: RGB to video without naming the colour matrix shifts the reds -> tools/render.mjs names both sides.
